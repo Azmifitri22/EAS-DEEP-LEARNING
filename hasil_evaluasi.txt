@@ -1,0 +1,16 @@
+===== Evaluasi Test | Mode: KEYWORD_PENDUKUNG | Target: is_relevant_keyword =====
+              precision    recall  f1-score   support
+
+           0     0.9927    0.9967    0.9947      2451
+           1     0.9799    0.9560    0.9678       409
+
+    accuracy                         0.9909      2860
+   macro avg     0.9863    0.9764    0.9813      2860
+weighted avg     0.9909    0.9909    0.9909      2860
+
+Confusion Matrix:
+[[2443    8]
+ [  18  391]]
+
+PR-AUC  : 0.9904
+ROC-AUC : 0.9972
